@@ -1,0 +1,8 @@
+﻿__pycache__/
+.pytest_cache/
+*.pyc
+report_run_*.html
+report_tuan11.html
+*.apk
+*.lnk
+.vscode/
